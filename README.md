@@ -4,31 +4,26 @@ A small extension for Brave, Chrome and Firefox that hides Facebook Marketplace 
 
 ## Install
 
-### Step 1: download it (all browsers)
-1. On GitHub, click **Code**, then **Download ZIP**.
-2. Double-click the ZIP to open it.
-3. Move the folder somewhere permanent, such as Documents. Your browser reads it from there, so don't delete or move it later.
-
-### Step 2: add it to your browser
-
 **Brave or Chrome**
-1. Type `brave://extensions` (Brave) or `chrome://extensions` (Chrome) in the address bar and press Return.
-2. Turn on **Developer mode** (top right).
-3. Click **Load unpacked** (top left).
-4. Choose the folder you moved, the one containing `manifest.json`, and click **Select**.
-5. Click the puzzle-piece icon near the address bar, then the pin next to **Marketplace Local Only**.
+1. Go to the [latest release](https://github.com/nesrex/marketplace-local-only/releases/latest) and download the `.zip` file under **Assets**.
+2. Double-click the ZIP to open it, then move the folder somewhere permanent, such as Documents. Your browser reads it from there, so don't delete or move it later.
+3. Type `brave://extensions` (Brave) or `chrome://extensions` (Chrome) in the address bar and press Return.
+4. Turn on **Developer mode** (top right).
+5. Click **Load unpacked** (top left).
+6. Choose the folder you moved, the one containing `manifest.json`, and click **Select**.
+7. Click the puzzle-piece icon near the address bar, then the pin next to **Marketplace Local Only**.
 
 **Firefox (version 127 or newer)**
-1. Type `about:debugging#/runtime/this-firefox` in the address bar and press Return.
-2. Click **Load Temporary Add-on**.
-3. Open the folder you moved, choose `manifest.json`, and click **Open**.
-4. Click the puzzle-piece icon near the address bar to find **Marketplace Local Only**.
+1. Go to the [latest release](https://github.com/nesrex/marketplace-local-only/releases/latest). Under **Assets**, right-click the `.xpi` file and choose **Save Link As**.
+2. Type `about:addons` in the address bar and press Return.
+3. Click the gear, then **Install Add-on From File**.
+4. Choose the `.xpi` file, then click **Add**.
 
-Firefox removes it each time you quit, so repeat these steps next time. Firefox only keeps extensions that Mozilla has signed, and this one isn't signed yet.
+The Firefox file is signed by Mozilla, so it stays installed when you quit.
 
 If nothing is hidden in Firefox, click the puzzle-piece icon, then the gear next to the extension, and allow it on `www.facebook.com`.
 
-### Step 3: choose your location
+### Choose your location
 The extension opens a page asking where "local" should be. Pick one:
 - **Use my Facebook location** reads the town and miles already set on your Marketplace page.
 - **Enter my location** lets you type a city, state and miles.
