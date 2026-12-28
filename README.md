@@ -1,20 +1,41 @@
 # Marketplace Local Only
 
-A small extension for Brave (and other Chromium browsers) that hides Facebook Marketplace listings outside the radius you set. Not affiliated with Facebook or Meta.
+A small extension for Brave, Chrome and Firefox that hides Facebook Marketplace listings outside the radius you set. Not affiliated with Facebook or Meta.
 
-## Install in Brave
-1. On GitHub, click **Code**, then **Download ZIP**, and double-click the ZIP to open it. Put the folder somewhere permanent, such as Documents. Brave reads it from there every time, so don't delete or move it later.
-2. In Brave, type `brave://extensions` in the address bar and press Return.
-3. Turn on **Developer mode** (top right).
-4. Click **Load unpacked** (top left).
-5. Choose the folder (the one containing `manifest.json`) and click **Select**.
-6. The extension opens a page asking where "local" should be. Pick one:
-   - **Use my Facebook location** reads the town and miles already set on your Marketplace page.
-   - **Enter my location** lets you type a city, state and miles.
-7. Click the puzzle-piece icon near the address bar, then the pin next to **Marketplace Local Only**.
-8. Open https://www.facebook.com/marketplace/ and refresh the page if it was already open.
+## Install
+
+### Step 1: download it (all browsers)
+1. On GitHub, click **Code**, then **Download ZIP**.
+2. Double-click the ZIP to open it.
+3. Move the folder somewhere permanent, such as Documents. Your browser reads it from there, so don't delete or move it later.
+
+### Step 2: add it to your browser
+
+**Brave or Chrome**
+1. Type `brave://extensions` (Brave) or `chrome://extensions` (Chrome) in the address bar and press Return.
+2. Turn on **Developer mode** (top right).
+3. Click **Load unpacked** (top left).
+4. Choose the folder you moved, the one containing `manifest.json`, and click **Select**.
+5. Click the puzzle-piece icon near the address bar, then the pin next to **Marketplace Local Only**.
+
+**Firefox (version 127 or newer)**
+1. Type `about:debugging#/runtime/this-firefox` in the address bar and press Return.
+2. Click **Load Temporary Add-on**.
+3. Open the folder you moved, choose `manifest.json`, and click **Open**.
+4. Click the puzzle-piece icon near the address bar to find **Marketplace Local Only**.
+
+Firefox removes it each time you quit, so repeat these steps next time. Firefox only keeps extensions that Mozilla has signed, and this one isn't signed yet.
+
+If nothing is hidden in Firefox, click the puzzle-piece icon, then the gear next to the extension, and allow it on `www.facebook.com`.
+
+### Step 3: choose your location
+The extension opens a page asking where "local" should be. Pick one:
+- **Use my Facebook location** reads the town and miles already set on your Marketplace page.
+- **Enter my location** lets you type a city, state and miles.
 
 Nothing is hidden until you choose. If you closed that page, click the extension's icon to see it again.
+
+Then open https://www.facebook.com/marketplace/, or refresh it if it was already open.
 
 ## Use it
 Click the extension's icon to see how many listings were hidden and why.

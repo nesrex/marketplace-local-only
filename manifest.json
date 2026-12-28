@@ -1,10 +1,20 @@
 {
   "manifest_version": 3,
   "name": "Marketplace Local Only",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Hides Facebook Marketplace listings that are outside the radius you set.",
   "permissions": ["storage"],
-  "background": { "service_worker": "background.js" },
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["filter.js", "background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "marketplace-local-only@nesrex.github.io",
+      "strict_min_version": "127.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
   "content_scripts": [
     {
       "matches": ["https://www.facebook.com/marketplace/*"],

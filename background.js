@@ -1,5 +1,6 @@
 // Looks up town coordinates from the files bundled with the extension. Nothing leaves the computer.
-importScripts('filter.js');
+// Chromium runs this as a service worker; Firefox loads filter.js from the manifest instead.
+if (typeof importScripts === 'function') importScripts('filter.js');
 const states = {};
 function loadState(code) {
   if (!/^[A-Z]{2}$/.test(code)) return Promise.resolve({});
