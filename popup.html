@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Marketplace Local Only</title>
+<style>
+:root{color-scheme:light dark}
+body{width:290px;margin:0 auto;padding:14px;font:14px/1.4 system-ui,sans-serif}
+h1{font-size:15px;margin:0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+label{cursor:pointer}
+input[type=checkbox]{width:18px;height:18px;margin:0;flex:none;accent-color:#1877f2}
+#area{margin:10px 0 4px}
+#total{font-size:28px;font-weight:700;line-height:1.1}
+ul{margin:4px 0 10px;padding-left:18px}
+hr{border:0;border-top:1px solid #8885;margin:10px 0}
+#manualBox{margin-top:8px;display:grid;gap:6px}
+#manualBox input{font:inherit;padding:5px;width:100%;box-sizing:border-box}
+button{font:inherit;padding:6px;cursor:pointer}
+small{opacity:.75}
+#setup{display:grid;gap:8px}#setup p{margin:0}
+[hidden]{display:none!important}
+</style></head><body>
+<div id="setup" hidden>
+  <h1>Where should "local" be?</h1>
+  <p>Nothing is hidden until you choose. You can change this later.</p>
+  <button type="button" id="useFacebook">Use my Facebook location</button>
+  <small>Reads the town and miles already set on your Marketplace page. It stays on your computer.</small>
+  <button type="button" id="useManual">Enter my location</button>
+</div>
+<div id="main" hidden>
+<label class="row"><h1>Show local only</h1><input type="checkbox" id="enabled"></label>
+<div id="area" role="status"></div>
+<div id="counts" hidden>
+  <div><span id="total">0</span> hidden on this page</div>
+  <ul><li><span id="outside">0</span> outside your radius</li><li><span id="shipped">0</span> shipped only</li><li id="unkHiddenRow"><span id="unkHidden">0</span> location unknown</li></ul>
+  <div><span id="inside">0</span> local listings showing</div>
+</div>
+<hr>
+<label class="row"><span>Show listings with unknown location (<span id="unknown">0</span>)</span><input type="checkbox" id="showUnknown"></label>
+<hr>
+<label class="row"><span>Set location myself</span><input type="checkbox" id="manual"></label>
+</div>
+<form id="manualBox" hidden>
+  <label>City and state <input id="manualPlace" placeholder="City, State" autocomplete="off"></label>
+  <label>Miles <input id="manualMiles" type="number" min="1" max="500" step="1" placeholder="Miles from there"></label>
+  <button type="submit">Save location</button><div id="msg" role="status"></div>
+</form>
+<hr><small>Distances are approximate: they are measured in a straight line to the middle of the listing's town.</small>
+<script src="filter.js"></script><script src="popup.js"></script>
+</body></html>
